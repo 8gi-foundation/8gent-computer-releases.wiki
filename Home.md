@@ -5,15 +5,9 @@
 | | |
 |---|---|
 | Family | **face**: Sites and channels the outside world reaches. Story, docs, releases. |
-| Status | **release-channel** |
-| Owner | 8TO Rishi |
+| Status | **maintenance** |
 | Domains | [github.com/8gi-foundation/8gent-computer-releases/releases/latest](https://github.com/8gi-foundation/8gent-computer-releases/releases/latest) |
 | Through-lines | `tl:cross-platform` One daemon, many bodies; `tl:adopted` Escapes n=1 |
-| Visibility | unknown (intent: public) |
-| Licence | unknown |
-| Default branch | unknown |
-| Last push | unknown |
-| Open issues / PRs | unknown |
 
 ## Why this is its own repository
 
@@ -21,11 +15,11 @@ Lets the public download releases without exposing the private source.
 
 ## Depends on
 
-- [8gent-computer](https://github.com/8gi-foundation/8gent-computer): distributes its built releases ([wiki](https://github.com/8gi-foundation/8gent-computer/wiki))
+- `8gent-computer` (Foundation, private), build: distributes its built releases
 
 ## Consumed by
 
-- nothing inside the org depends on this repo
+- nothing inside the org depends on this repository
 
 ## Roadmap
 
@@ -41,4 +35,16 @@ graph LR
   style r_8gent_computer_releases stroke-width:3px
 ```
 
-Full map: [8GI Org Atlas](https://github.com/8gi-foundation/8gi-governance/blob/main/docs/8GI-ORG-ATLAS.md) and the [ecosystem hub wiki](https://github.com/8gi-foundation/8gi-governance/wiki). Rendered 2026-09-01.
+Solid arrows are runtime, build, deploy, contract, install or template couplings. Dashed arrows are documentation or planned links.
+
+This page is generated from the 8GI Foundation's ecosystem manifest (updated 2026-09-01). Wiki: [8gent-computer-releases](https://github.com/8gi-foundation/8gent-computer-releases/wiki).
+
+| Live on GitHub | |
+|---|---|
+| Visibility | public |
+| Licence on GitHub | none |
+| Default branch | main |
+| Last push | 2026-08-20 |
+| Open issues / PRs | 0 / 0 |
+
+_Rendered 2026-09-01._
