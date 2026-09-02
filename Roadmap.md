@@ -4,4 +4,4 @@ Through-lines: `tl:cross-platform` `tl:adopted`.
 
 Roadmap lives in [8gent-computer](https://github.com/8gi-foundation/8gent-computer/wiki/Roadmap).
 
-_Rendered 2026-09-01._
+_Rendered 2026-09-02._
